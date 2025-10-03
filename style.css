@@ -1,0 +1,139 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body styling start from here */
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: hsl(217, 54%, 11%);
+  color: hsl(0, 0%, 100%);
+  font-family: "Outfit", sans-serif;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+/* main body styling start from here */
+
+main {
+  width: 300px;
+}
+
+.main__card__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: hsl(216, 50%, 16%);
+}
+.card__img {
+  margin-bottom: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card__img::after {
+  content: url(./images/icon-view.svg);
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 255, 247, 0.5);
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  border-radius: 8px;
+}
+.card__img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}
+.card__heading h1 {
+  font-size: 20px;
+  text-align: left;
+  padding-bottom: 18px;
+  color: hsl(0, 0%, 100%);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.card__info p {
+  font-size: 15px;
+  color: hsl(215, 51%, 70%);
+  margin-bottom: 16px;
+}
+
+.card__nft__info,
+.left__info,
+.right__info,
+.author__credit {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card__nft__info {
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid hsl(215, 32%, 27%);
+}
+
+.left__info p,
+.right__info p {
+  padding-left: 6px;
+  color: hsl(178, 100%, 50%);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.right__info p {
+  color: hsl(215, 51%, 70%);
+  font-weight: 400;
+}
+
+.author__credit {
+  margin-bottom: 16px;
+  justify-content: flex-start;
+}
+
+.author__credit img {
+  border-radius: 50%;
+  border: 2px solid hsl(0, 0%, 100%);
+  margin-right: 16px;
+}
+
+.author__credit p {
+  font-size: 15px;
+  color: hsl(215, 51%, 70%);
+}
+
+.author__credit span {
+  color: whitesmoke;
+  padding-left: 8px;
+  transition: all 0.3s ease;
+}
+
+/* all hover effect styling */
+
+.card__heading h1:hover,
+.author__credit span:hover {
+  color: hsl(178, 100%, 50%);
+  cursor: pointer;
+}
+
+.card__img:hover::after {
+  opacity: 1;
+  cursor: pointer;
+}
